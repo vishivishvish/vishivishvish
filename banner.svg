@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Commit-reactive animated pixel banner for vishivishvish">
+<title>Animus Terminal // Vishnu - commit-reactive pixel banner</title>
+<defs>
+<style type="text/css"><![CDATA[
+  .text { fill: #e2e8f0; font-family: "Courier New", Courier, monospace; }
+  .muted { fill: #94a3b8; font-family: "Courier New", Courier, monospace; }
+  @keyframes speechCycle {
+    0%, 48% { opacity: 1; }
+    52%, 100% { opacity: 0; }
+  }
+  @keyframes speechCycleB {
+    0%, 48% { opacity: 0; }
+    52%, 100% { opacity: 1; }
+  }
+  @keyframes typePulse {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0.35; }
+  }
+  @keyframes packetBob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  @keyframes glowPulse {
+    0%, 100% { opacity: 0.55; filter: brightness(1); }
+    50% { opacity: 0.9; filter: brightness(1.4); }
+  }
+]]></style>
+</defs>
+<rect x="0" y="0" width="860" height="250" fill="#0b1020" shape-rendering="crispEdges" />
+<rect x="8" y="8" width="844" height="234" fill="#111936" shape-rendering="crispEdges" />
+<rect x="8" y="8" width="844" height="234" fill="none" stroke="#2a3a5e" stroke-width="4" shape-rendering="crispEdges" />
+<rect x="12" y="12" width="836" height="3" fill="#22d3ee" opacity="0.35" />
+<rect x="12" y="235" width="836" height="3" fill="#ef4444" opacity="0.35" />
+<text x="100" y="30" class="text" fill="#e2e8f0" font-size="20" font-family="Courier New, Courier, monospace" text-anchor="start" style="">ANIMUS TERMINAL // VISHNU</text>
+<rect x="40" y="46" width="230" height="56" fill="#0f172a" shape-rendering="crispEdges" />
+<rect x="40" y="46" width="230" height="56" fill="none" stroke="#ef4444" stroke-width="3" shape-rendering="crispEdges" />
+<polygon points="240,102 260,102 250,114" fill="#0f172a" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" />
+<text x="155.0" y="66" class="text" fill="#e2e8f0" font-size="13" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycle 6s infinite;">hi, i'm vishnu</text>
+<text x="155.0" y="66" class="text" fill="#e2e8f0" font-size="13" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycleB 6s infinite;">ai products @ great learning</text>
+<text x="155.0" y="88" class="text" fill="#94a3b8" font-size="10" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycle 6s infinite;">BUILDING</text>
+<text x="155.0" y="88" class="text" fill="#94a3b8" font-size="10" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycleB 6s infinite;">animus sync active</text>
+<polygon points="312,94 350,114 294,114" fill="#f8fafc" />
+<rect x="294" y="114" width="56" height="22" fill="#f8fafc" shape-rendering="crispEdges" />
+<rect x="304" y="106" width="36" height="12" fill="#f8fafc" shape-rendering="crispEdges" />
+<rect x="304" y="122" width="36" height="14" fill="#0b1020" shape-rendering="crispEdges" />
+<rect x="308" y="126" width="4" height="4" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="324" y="126" width="4" height="4" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="290" y="142" width="60" height="44" fill="#f8fafc" shape-rendering="crispEdges" />
+<rect x="300" y="162" width="40" height="6" fill="#ef4444" shape-rendering="crispEdges" />
+<rect x="314" y="164" width="12" height="2" fill="#fbbf24" shape-rendering="crispEdges" />
+<rect x="280" y="150" width="14" height="24" fill="#cbd5e1" shape-rendering="crispEdges" />
+<rect x="346" y="150" width="14" height="24" fill="#cbd5e1" shape-rendering="crispEdges" />
+<g class="type-hands" style="animation: typePulse 1.2s infinite;">
+<rect x="280" y="172" width="10" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="342" y="172" width="10" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+</g>
+<rect x="304" y="182" width="14" height="20" fill="#0b1020" shape-rendering="crispEdges" />
+<rect x="322" y="182" width="14" height="20" fill="#0b1020" shape-rendering="crispEdges" />
+<rect x="262" y="190" width="198" height="12" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="262" y="190" width="198" height="3" fill="#475569" shape-rendering="crispEdges" />
+<rect x="346" y="106" width="82" height="74" fill="#22d3ee" opacity="0.1" shape-rendering="crispEdges" />
+<rect x="352" y="112" width="70" height="62" fill="#0b1020" shape-rendering="crispEdges" />
+<rect x="352" y="112" width="70" height="4" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="380" y="172" width="14" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="374" y="180" width="26" height="4" fill="#1e293b" shape-rendering="crispEdges" />
+<text x="358" y="126" class="text" fill="#22d3ee" font-size="7" font-family="Courier New, Courier, monospace" text-anchor="start" style="">// animus://sync</text>
+<text x="358" y="136" class="text" fill="#22d3ee" font-size="7" font-family="Courier New, Courier, monospace" text-anchor="start" style="">git commit -m 'feat'</text>
+<text x="358" y="146" class="text" fill="#22d3ee" font-size="7" font-family="Courier New, Courier, monospace" text-anchor="start" style="">[ok] deployed</text>
+<g style="animation: packetBob 2s infinite ease-in-out;">
+<rect x="392" y="88" width="20" height="20" fill="#22d3ee" opacity="0.2" shape-rendering="crispEdges" />
+<polygon points="402,91 409,98 402,105 395,98" fill="#22d3ee" />
+<rect x="400" y="91" width="4" height="3" fill="#fbbf24" shape-rendering="crispEdges" />
+</g>
+<rect x="540" y="40" width="300" height="180" fill="#111936" shape-rendering="crispEdges" />
+<rect x="540" y="40" width="300" height="180" fill="none" stroke="#2a3a5e" stroke-width="3" shape-rendering="crispEdges" />
+<rect x="546" y="46" width="288" height="3" fill="#22d3ee" opacity="0.5" />
+<text x="554" y="56" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">MOOD</text>
+<text x="828" y="56" class="value" fill="#fbbf24" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">BUILDING</text>
+<text x="554" y="82" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">THIS WEEK</text>
+<text x="828" y="82" class="value" fill="#22d3ee" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">3 commits</text>
+<text x="554" y="108" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">STREAK</text>
+<text x="828" y="108" class="value" fill="#fbbf24" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">18 days</text>
+<text x="554" y="134" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">REPOS</text>
+<text x="828" y="134" class="value" fill="#22d3ee" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">10 public</text>
+<text x="554" y="160" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">YEAR</text>
+<text x="828" y="160" class="value" fill="#94a3b8" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">641 contributions</text>
+<text x="554" y="190" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">ANIMUS SYNC</text>
+<rect x="554" y="204" width="272" height="12" fill="#0f172a" shape-rendering="crispEdges" />
+<rect x="554" y="204" width="272" height="12" fill="none" stroke="#2a3a5e" stroke-width="2" shape-rendering="crispEdges" />
+<rect x="555.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="577.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="600.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="622.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="645.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="667.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="690.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="712.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="735.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="757.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="780.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<rect x="802.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
+<text x="554" y="222" class="muted" fill="#94a3b8" font-size="11" font-family="Courier New, Courier, monospace" text-anchor="start" style="">15% weekly activity</text>
+</svg>
