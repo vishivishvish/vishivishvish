@@ -116,7 +116,8 @@ def fetch_stats():
             week_total = sum(
                 d.get("contributionCount", 0) for d in weeks[-1].get("contributionDays", [])
             )
-        stats["week"] = week_total
+        # past 7 days (rolling), not just the current calendar week
+        stats["week"] = sum(c for _, c in calendar[-7:]) if calendar else week_total
         stats["calendar"] = calendar
         stats["streak"] = compute_streak(calendar)
     except Exception as exc:  # noqa: BLE001
@@ -371,8 +372,7 @@ def build_svg(stats):
         sx_seg = bar_x + 1 + i * seg_w
         svg.append(f'<rect x="{sx_seg:.1f}" y="{bar_top+1}" width="{seg_w-1:.1f}" height="{bar_h-2}" '
                    f'fill="{fill}" shape-rendering="crispEdges" />')
-    svg.append(text(px0 + 14, bar_top + bar_h + 6, f"{sync_pct}% weekly activity",
-                    fill=MUTED, size=11, klass="muted"))
+    svg.append(text(px0 + pw - 14, bar_label_y, f"{sync_pct}%", fill=CYAN, size=12, anchor="end", klass="value"))
 
     svg.append('</svg>')
     return "\n".join(svg)

@@ -37,7 +37,7 @@
 <polygon points="240,102 260,102 250,114" fill="#0f172a" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" />
 <text x="155.0" y="66" class="text" fill="#e2e8f0" font-size="13" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycle 6s infinite;">hi, i'm vishnu</text>
 <text x="155.0" y="66" class="text" fill="#e2e8f0" font-size="13" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycleB 6s infinite;">ai products @ great learning</text>
-<text x="155.0" y="88" class="text" fill="#94a3b8" font-size="10" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycle 6s infinite;">BUILDING</text>
+<text x="155.0" y="88" class="text" fill="#94a3b8" font-size="10" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycle 6s infinite;">LOCKED IN</text>
 <text x="155.0" y="88" class="text" fill="#94a3b8" font-size="10" font-family="Courier New, Courier, monospace" text-anchor="middle" style="animation: speechCycleB 6s infinite;">animus sync active</text>
 <polygon points="312,94 350,114 294,114" fill="#f8fafc" />
 <rect x="294" y="114" width="56" height="22" fill="#f8fafc" shape-rendering="crispEdges" />
@@ -75,9 +75,9 @@
 <rect x="540" y="40" width="300" height="180" fill="none" stroke="#2a3a5e" stroke-width="3" shape-rendering="crispEdges" />
 <rect x="546" y="46" width="288" height="3" fill="#22d3ee" opacity="0.5" />
 <text x="554" y="56" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">MOOD</text>
-<text x="828" y="56" class="value" fill="#fbbf24" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">BUILDING</text>
+<text x="828" y="56" class="value" fill="#22d3ee" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">LOCKED IN</text>
 <text x="554" y="82" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">THIS WEEK</text>
-<text x="828" y="82" class="value" fill="#22d3ee" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">3 commits</text>
+<text x="828" y="82" class="value" fill="#22d3ee" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">21 commits</text>
 <text x="554" y="108" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">STREAK</text>
 <text x="828" y="108" class="value" fill="#fbbf24" font-size="16" font-family="Courier New, Courier, monospace" text-anchor="end" style="">18 days</text>
 <text x="554" y="134" class="label" fill="#94a3b8" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="start" style="">REPOS</text>
@@ -89,15 +89,15 @@
 <rect x="554" y="204" width="272" height="12" fill="none" stroke="#2a3a5e" stroke-width="2" shape-rendering="crispEdges" />
 <rect x="555.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
 <rect x="577.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
-<rect x="600.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="622.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="645.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="667.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="690.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="712.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="735.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="757.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="780.0" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<rect x="802.5" y="205" width="21.5" height="10" fill="#1e293b" shape-rendering="crispEdges" />
-<text x="554" y="222" class="muted" fill="#94a3b8" font-size="11" font-family="Courier New, Courier, monospace" text-anchor="start" style="">15% weekly activity</text>
+<rect x="600.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="622.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="645.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="667.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="690.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="712.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="735.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="757.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="780.0" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<rect x="802.5" y="205" width="21.5" height="10" fill="#22d3ee" shape-rendering="crispEdges" />
+<text x="826" y="190" class="value" fill="#22d3ee" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="end" style="">100%</text>
 </svg>
