@@ -20,11 +20,6 @@ SINCE_WINDOW_HOURS = 48
 MAX_RETRIES = 3
 MAX_WAIT_SECONDS = 120
 
-ALLOWED_EMAILS = {
-    "12468417+vishivishvish@users.noreply.github.com",
-    "vishnu.subramanian93@gmail.com",
-}
-
 LAST_RATE_LIMIT_REMAINING = None
 
 
@@ -176,17 +171,6 @@ def within_window(commit, since_dt, now_dt):
 
 
 def should_count(commit, since_dt, now_dt):
-    author = commit.get("author")
-    if author is not None and isinstance(author, dict):
-        login = author.get("login") or ""
-        if login.lower() != USER:
-            return False
-    else:
-        email = (
-            commit.get("commit", {}).get("author", {}).get("email", "")
-        )
-        if email not in ALLOWED_EMAILS:
-            return False
     return within_window(commit, since_dt, now_dt)
 
 
@@ -247,8 +231,7 @@ def build_readme(repo_counts, grammar_line, now):
             "",
         ]
     lines += [
-        "**say hi:** [X (@vishivishx)](https://x.com/vishivishx) "
-        "· [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer)",
+        "[X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer)",
         "",
         grammar_line,
     ]
