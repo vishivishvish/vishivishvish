@@ -9,6 +9,6 @@
 
 _Last updated: 30 Dec 2026, 04:11 PM IST_
 
-[X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer)
+[X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer) • [Webpage](https://vishivishvish.github.io/)
 
 <!-- readme-grammar-pass: 2026-12-22 -->

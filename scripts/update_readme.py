@@ -231,7 +231,7 @@ def build_readme(repo_counts, grammar_line, now):
             "",
         ]
     lines += [
-        "[X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer)",
+        "[X](https://x.com/vishivishx) • [LinkedIn](https://linkedin.com/in/vishnu-subramanian-iyer) • [Webpage](https://vishivishvish.github.io/)",
         "",
         grammar_line,
     ]
